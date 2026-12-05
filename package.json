@@ -1,0 +1,11 @@
+{
+  "name": "lisbonline-event-check",
+  "version": "0.1.0",
+  "description": "Check event listings for bad dates, missing fields, and possible duplicates",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": "./src/check.mjs",
+  "bin": { "lisbonline-event-check": "./bin/event-check.mjs" },
+  "scripts": { "test": "node --test" }
+}
